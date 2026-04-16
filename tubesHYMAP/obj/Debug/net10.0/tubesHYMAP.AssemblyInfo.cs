@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tubesHYMAP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60555d147cd9acce918a302b7b416e984683fc6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("tubesHYMAP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tubesHYMAP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

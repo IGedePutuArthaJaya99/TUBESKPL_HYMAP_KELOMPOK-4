@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\tubesHYMAP\\tubesHYMAP.csproj": {}
+    "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\TUBESKPL_HYMAP_KELOMPOK-4\\tubesHYMAP\\tubesHYMAP.csproj": {}
   },
   "projects": {
-    "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\tubesHYMAP\\tubesHYMAP.csproj": {
+    "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\TUBESKPL_HYMAP_KELOMPOK-4\\tubesHYMAP\\tubesHYMAP.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\tubesHYMAP\\tubesHYMAP.csproj",
+        "projectUniqueName": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\TUBESKPL_HYMAP_KELOMPOK-4\\tubesHYMAP\\tubesHYMAP.csproj",
         "projectName": "tubesHYMAP",
-        "projectPath": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\tubesHYMAP\\tubesHYMAP.csproj",
+        "projectPath": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\TUBESKPL_HYMAP_KELOMPOK-4\\tubesHYMAP\\tubesHYMAP.csproj",
         "packagesPath": "C:\\Users\\firdaus-macbook\\.nuget\\packages\\",
-        "outputPath": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\tubesHYMAP\\obj\\",
+        "outputPath": "\\\\Mac\\Home\\Downloads\\tubesHYMAP\\TUBESKPL_HYMAP_KELOMPOK-4\\tubesHYMAP\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
